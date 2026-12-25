@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T10:17:27.035Z",
+  "updatedAt": "2026-12-25T16:30:50.027Z",
   "source": {
     "url": "https://www.powerballgame.co.kr/"
   },
   "keepDays": 365,
-  "latestYmd": "2026-12-25",
+  "latestYmd": "2026-12-26",
   "draws": [
     {
       "ymd": "2026-02-21",
@@ -1329094,6 +1329094,1131 @@
       ],
       "powerball": 5,
       "sum": 66,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652495,
+      "todayRound": 232,
+      "balls": [
+        5,
+        27,
+        26,
+        18,
+        10
+      ],
+      "powerball": 8,
+      "sum": 86,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652496,
+      "todayRound": 233,
+      "balls": [
+        25,
+        10,
+        1,
+        5,
+        3
+      ],
+      "powerball": 4,
+      "sum": 44,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652497,
+      "todayRound": 234,
+      "balls": [
+        13,
+        21,
+        20,
+        14,
+        25
+      ],
+      "powerball": 8,
+      "sum": 93,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652498,
+      "todayRound": 235,
+      "balls": [
+        20,
+        10,
+        9,
+        24,
+        21
+      ],
+      "powerball": 9,
+      "sum": 84,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652499,
+      "todayRound": 236,
+      "balls": [
+        19,
+        26,
+        17,
+        3,
+        23
+      ],
+      "powerball": 6,
+      "sum": 88,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652500,
+      "todayRound": 237,
+      "balls": [
+        20,
+        19,
+        7,
+        16,
+        13
+      ],
+      "powerball": 8,
+      "sum": 75,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652501,
+      "todayRound": 238,
+      "balls": [
+        23,
+        28,
+        19,
+        27,
+        9
+      ],
+      "powerball": 5,
+      "sum": 106,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652502,
+      "todayRound": 239,
+      "balls": [
+        19,
+        17,
+        11,
+        1,
+        9
+      ],
+      "powerball": 8,
+      "sum": 57,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652503,
+      "todayRound": 240,
+      "balls": [
+        13,
+        6,
+        22,
+        28,
+        24
+      ],
+      "powerball": 9,
+      "sum": 93,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652504,
+      "todayRound": 241,
+      "balls": [
+        19,
+        26,
+        18,
+        21,
+        9
+      ],
+      "powerball": 1,
+      "sum": 93,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652505,
+      "todayRound": 242,
+      "balls": [
+        2,
+        18,
+        8,
+        1,
+        7
+      ],
+      "powerball": 1,
+      "sum": 36,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652506,
+      "todayRound": 243,
+      "balls": [
+        3,
+        7,
+        12,
+        20,
+        11
+      ],
+      "powerball": 7,
+      "sum": 53,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652507,
+      "todayRound": 244,
+      "balls": [
+        22,
+        2,
+        18,
+        17,
+        21
+      ],
+      "powerball": 9,
+      "sum": 80,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652508,
+      "todayRound": 245,
+      "balls": [
+        14,
+        22,
+        13,
+        28,
+        7
+      ],
+      "powerball": 5,
+      "sum": 84,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652509,
+      "todayRound": 246,
+      "balls": [
+        2,
+        16,
+        24,
+        22,
+        26
+      ],
+      "powerball": 2,
+      "sum": 90,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652510,
+      "todayRound": 247,
+      "balls": [
+        20,
+        14,
+        2,
+        21,
+        8
+      ],
+      "powerball": 3,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652511,
+      "todayRound": 248,
+      "balls": [
+        21,
+        7,
+        14,
+        18,
+        1
+      ],
+      "powerball": 3,
+      "sum": 61,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652512,
+      "todayRound": 249,
+      "balls": [
+        13,
+        5,
+        21,
+        6,
+        20
+      ],
+      "powerball": 6,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652513,
+      "todayRound": 250,
+      "balls": [
+        16,
+        17,
+        11,
+        1,
+        5
+      ],
+      "powerball": 2,
+      "sum": 50,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652514,
+      "todayRound": 251,
+      "balls": [
+        21,
+        2,
+        9,
+        20,
+        17
+      ],
+      "powerball": 0,
+      "sum": 69,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652515,
+      "todayRound": 252,
+      "balls": [
+        22,
+        17,
+        1,
+        7,
+        9
+      ],
+      "powerball": 3,
+      "sum": 56,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652516,
+      "todayRound": 253,
+      "balls": [
+        6,
+        28,
+        14,
+        20,
+        8
+      ],
+      "powerball": 6,
+      "sum": 76,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652517,
+      "todayRound": 254,
+      "balls": [
+        27,
+        3,
+        12,
+        2,
+        21
+      ],
+      "powerball": 4,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652518,
+      "todayRound": 255,
+      "balls": [
+        1,
+        27,
+        18,
+        16,
+        26
+      ],
+      "powerball": 8,
+      "sum": 88,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652519,
+      "todayRound": 256,
+      "balls": [
+        23,
+        10,
+        22,
+        5,
+        11
+      ],
+      "powerball": 8,
+      "sum": 71,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652520,
+      "todayRound": 257,
+      "balls": [
+        3,
+        10,
+        9,
+        14,
+        16
+      ],
+      "powerball": 2,
+      "sum": 52,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652521,
+      "todayRound": 258,
+      "balls": [
+        26,
+        15,
+        19,
+        16,
+        9
+      ],
+      "powerball": 3,
+      "sum": 85,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652522,
+      "todayRound": 259,
+      "balls": [
+        27,
+        1,
+        12,
+        28,
+        21
+      ],
+      "powerball": 7,
+      "sum": 89,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652523,
+      "todayRound": 260,
+      "balls": [
+        9,
+        2,
+        11,
+        19,
+        3
+      ],
+      "powerball": 4,
+      "sum": 44,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652524,
+      "todayRound": 261,
+      "balls": [
+        6,
+        15,
+        1,
+        12,
+        25
+      ],
+      "powerball": 3,
+      "sum": 59,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652525,
+      "todayRound": 262,
+      "balls": [
+        1,
+        12,
+        11,
+        17,
+        19
+      ],
+      "powerball": 7,
+      "sum": 60,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652526,
+      "todayRound": 263,
+      "balls": [
+        6,
+        11,
+        16,
+        12,
+        1
+      ],
+      "powerball": 8,
+      "sum": 46,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652527,
+      "todayRound": 264,
+      "balls": [
+        16,
+        1,
+        18,
+        17,
+        10
+      ],
+      "powerball": 9,
+      "sum": 62,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652528,
+      "todayRound": 265,
+      "balls": [
+        9,
+        22,
+        12,
+        1,
+        16
+      ],
+      "powerball": 3,
+      "sum": 60,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652529,
+      "todayRound": 266,
+      "balls": [
+        16,
+        19,
+        9,
+        14,
+        8
+      ],
+      "powerball": 9,
+      "sum": 66,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652530,
+      "todayRound": 267,
+      "balls": [
+        5,
+        21,
+        23,
+        4,
+        25
+      ],
+      "powerball": 2,
+      "sum": 78,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652531,
+      "todayRound": 268,
+      "balls": [
+        23,
+        10,
+        5,
+        7,
+        20
+      ],
+      "powerball": 9,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652532,
+      "todayRound": 269,
+      "balls": [
+        15,
+        19,
+        14,
+        28,
+        8
+      ],
+      "powerball": 5,
+      "sum": 84,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652533,
+      "todayRound": 270,
+      "balls": [
+        27,
+        6,
+        20,
+        28,
+        25
+      ],
+      "powerball": 0,
+      "sum": 106,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652534,
+      "todayRound": 271,
+      "balls": [
+        18,
+        27,
+        20,
+        5,
+        2
+      ],
+      "powerball": 0,
+      "sum": 72,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652535,
+      "todayRound": 272,
+      "balls": [
+        27,
+        14,
+        11,
+        20,
+        6
+      ],
+      "powerball": 8,
+      "sum": 78,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652536,
+      "todayRound": 273,
+      "balls": [
+        9,
+        24,
+        2,
+        7,
+        10
+      ],
+      "powerball": 5,
+      "sum": 52,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652537,
+      "todayRound": 274,
+      "balls": [
+        18,
+        26,
+        9,
+        6,
+        19
+      ],
+      "powerball": 9,
+      "sum": 78,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652538,
+      "todayRound": 275,
+      "balls": [
+        18,
+        3,
+        24,
+        8,
+        4
+      ],
+      "powerball": 8,
+      "sum": 57,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652539,
+      "todayRound": 276,
+      "balls": [
+        17,
+        6,
+        21,
+        25,
+        2
+      ],
+      "powerball": 4,
+      "sum": 71,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652540,
+      "todayRound": 277,
+      "balls": [
+        11,
+        3,
+        19,
+        4,
+        1
+      ],
+      "powerball": 0,
+      "sum": 38,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652541,
+      "todayRound": 278,
+      "balls": [
+        1,
+        6,
+        19,
+        23,
+        24
+      ],
+      "powerball": 8,
+      "sum": 73,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652542,
+      "todayRound": 279,
+      "balls": [
+        17,
+        25,
+        1,
+        20,
+        7
+      ],
+      "powerball": 7,
+      "sum": 70,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652543,
+      "todayRound": 280,
+      "balls": [
+        23,
+        5,
+        21,
+        20,
+        24
+      ],
+      "powerball": 4,
+      "sum": 93,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652544,
+      "todayRound": 281,
+      "balls": [
+        3,
+        20,
+        24,
+        11,
+        19
+      ],
+      "powerball": 3,
+      "sum": 77,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652545,
+      "todayRound": 282,
+      "balls": [
+        10,
+        18,
+        1,
+        20,
+        15
+      ],
+      "powerball": 7,
+      "sum": 64,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652546,
+      "todayRound": 283,
+      "balls": [
+        26,
+        1,
+        7,
+        19,
+        21
+      ],
+      "powerball": 1,
+      "sum": 74,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652547,
+      "todayRound": 284,
+      "balls": [
+        18,
+        6,
+        12,
+        8,
+        22
+      ],
+      "powerball": 5,
+      "sum": 66,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652548,
+      "todayRound": 285,
+      "balls": [
+        1,
+        15,
+        16,
+        27,
+        14
+      ],
+      "powerball": 7,
+      "sum": 73,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652549,
+      "todayRound": 286,
+      "balls": [
+        5,
+        17,
+        7,
+        2,
+        15
+      ],
+      "powerball": 6,
+      "sum": 46,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652550,
+      "todayRound": 287,
+      "balls": [
+        14,
+        23,
+        17,
+        27,
+        21
+      ],
+      "powerball": 8,
+      "sum": 102,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-25",
+      "round": 1652551,
+      "todayRound": 288,
+      "balls": [
+        12,
+        17,
+        13,
+        6,
+        21
+      ],
+      "powerball": 1,
+      "sum": 69,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652552,
+      "todayRound": 1,
+      "balls": [
+        19,
+        13,
+        3,
+        15,
+        21
+      ],
+      "powerball": 3,
+      "sum": 71,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652553,
+      "todayRound": 2,
+      "balls": [
+        9,
+        22,
+        26,
+        14,
+        23
+      ],
+      "powerball": 0,
+      "sum": 94,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652554,
+      "todayRound": 3,
+      "balls": [
+        15,
+        2,
+        1,
+        6,
+        20
+      ],
+      "powerball": 7,
+      "sum": 44,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652555,
+      "todayRound": 4,
+      "balls": [
+        11,
+        2,
+        23,
+        6,
+        14
+      ],
+      "powerball": 6,
+      "sum": 56,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652556,
+      "todayRound": 5,
+      "balls": [
+        14,
+        17,
+        25,
+        21,
+        20
+      ],
+      "powerball": 3,
+      "sum": 97,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652557,
+      "todayRound": 6,
+      "balls": [
+        23,
+        15,
+        8,
+        6,
+        4
+      ],
+      "powerball": 2,
+      "sum": 56,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652558,
+      "todayRound": 7,
+      "balls": [
+        21,
+        1,
+        5,
+        19,
+        27
+      ],
+      "powerball": 0,
+      "sum": 73,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652559,
+      "todayRound": 8,
+      "balls": [
+        11,
+        22,
+        23,
+        28,
+        21
+      ],
+      "powerball": 1,
+      "sum": 105,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652560,
+      "todayRound": 9,
+      "balls": [
+        26,
+        3,
+        2,
+        11,
+        4
+      ],
+      "powerball": 7,
+      "sum": 46,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652561,
+      "todayRound": 10,
+      "balls": [
+        12,
+        24,
+        11,
+        28,
+        2
+      ],
+      "powerball": 9,
+      "sum": 77,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652562,
+      "todayRound": 11,
+      "balls": [
+        28,
+        24,
+        1,
+        5,
+        15
+      ],
+      "powerball": 1,
+      "sum": 73,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652563,
+      "todayRound": 12,
+      "balls": [
+        28,
+        27,
+        15,
+        19,
+        5
+      ],
+      "powerball": 5,
+      "sum": 94,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652564,
+      "todayRound": 13,
+      "balls": [
+        22,
+        9,
+        27,
+        17,
+        19
+      ],
+      "powerball": 6,
+      "sum": 94,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652565,
+      "todayRound": 14,
+      "balls": [
+        17,
+        7,
+        1,
+        26,
+        12
+      ],
+      "powerball": 5,
+      "sum": 63,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652566,
+      "todayRound": 15,
+      "balls": [
+        11,
+        25,
+        7,
+        12,
+        20
+      ],
+      "powerball": 9,
+      "sum": 75,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652567,
+      "todayRound": 16,
+      "balls": [
+        2,
+        17,
+        9,
+        4,
+        22
+      ],
+      "powerball": 0,
+      "sum": 54,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652568,
+      "todayRound": 17,
+      "balls": [
+        11,
+        19,
+        2,
+        20,
+        15
+      ],
+      "powerball": 9,
+      "sum": 67,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2026-12-26",
+      "round": 1652569,
+      "todayRound": 18,
+      "balls": [
+        9,
+        20,
+        8,
+        4,
+        5
+      ],
+      "powerball": 1,
+      "sum": 46,
       "_src": "powerballgame.co.kr"
     }
   ]
