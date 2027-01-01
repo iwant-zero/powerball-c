@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:18:43.120Z",
+  "updatedAt": "2027-01-01T21:39:39.873Z",
   "source": {
     "url": "https://www.powerballgame.co.kr/"
   },
@@ -1360579,6 +1360579,786 @@
       ],
       "powerball": 5,
       "sum": 83,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654595,
+      "todayRound": 28,
+      "balls": [
+        3,
+        26,
+        16,
+        18,
+        14
+      ],
+      "powerball": 4,
+      "sum": 77,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654596,
+      "todayRound": 29,
+      "balls": [
+        12,
+        11,
+        20,
+        4,
+        28
+      ],
+      "powerball": 0,
+      "sum": 75,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654597,
+      "todayRound": 30,
+      "balls": [
+        6,
+        21,
+        13,
+        8,
+        14
+      ],
+      "powerball": 6,
+      "sum": 62,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654598,
+      "todayRound": 31,
+      "balls": [
+        8,
+        2,
+        20,
+        17,
+        3
+      ],
+      "powerball": 1,
+      "sum": 50,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654599,
+      "todayRound": 32,
+      "balls": [
+        13,
+        2,
+        15,
+        3,
+        24
+      ],
+      "powerball": 4,
+      "sum": 57,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654600,
+      "todayRound": 33,
+      "balls": [
+        1,
+        19,
+        18,
+        11,
+        25
+      ],
+      "powerball": 4,
+      "sum": 74,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654601,
+      "todayRound": 34,
+      "balls": [
+        10,
+        12,
+        22,
+        27,
+        21
+      ],
+      "powerball": 0,
+      "sum": 92,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654602,
+      "todayRound": 35,
+      "balls": [
+        26,
+        28,
+        3,
+        7,
+        19
+      ],
+      "powerball": 8,
+      "sum": 83,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654603,
+      "todayRound": 36,
+      "balls": [
+        27,
+        14,
+        12,
+        8,
+        15
+      ],
+      "powerball": 0,
+      "sum": 76,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654604,
+      "todayRound": 37,
+      "balls": [
+        19,
+        4,
+        23,
+        15,
+        2
+      ],
+      "powerball": 7,
+      "sum": 63,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654605,
+      "todayRound": 38,
+      "balls": [
+        12,
+        6,
+        8,
+        2,
+        17
+      ],
+      "powerball": 1,
+      "sum": 45,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654606,
+      "todayRound": 39,
+      "balls": [
+        21,
+        25,
+        17,
+        9,
+        27
+      ],
+      "powerball": 6,
+      "sum": 99,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654607,
+      "todayRound": 40,
+      "balls": [
+        9,
+        26,
+        8,
+        15,
+        14
+      ],
+      "powerball": 8,
+      "sum": 72,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654608,
+      "todayRound": 41,
+      "balls": [
+        26,
+        6,
+        2,
+        17,
+        12
+      ],
+      "powerball": 8,
+      "sum": 63,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654609,
+      "todayRound": 42,
+      "balls": [
+        6,
+        1,
+        17,
+        5,
+        18
+      ],
+      "powerball": 1,
+      "sum": 47,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654610,
+      "todayRound": 43,
+      "balls": [
+        12,
+        21,
+        6,
+        13,
+        7
+      ],
+      "powerball": 6,
+      "sum": 59,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654611,
+      "todayRound": 44,
+      "balls": [
+        24,
+        16,
+        28,
+        19,
+        20
+      ],
+      "powerball": 1,
+      "sum": 107,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654612,
+      "todayRound": 45,
+      "balls": [
+        27,
+        21,
+        6,
+        4,
+        7
+      ],
+      "powerball": 8,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654613,
+      "todayRound": 46,
+      "balls": [
+        11,
+        19,
+        3,
+        22,
+        24
+      ],
+      "powerball": 0,
+      "sum": 79,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654614,
+      "todayRound": 47,
+      "balls": [
+        5,
+        17,
+        20,
+        27,
+        13
+      ],
+      "powerball": 9,
+      "sum": 82,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654615,
+      "todayRound": 48,
+      "balls": [
+        21,
+        9,
+        13,
+        11,
+        25
+      ],
+      "powerball": 2,
+      "sum": 79,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654616,
+      "todayRound": 49,
+      "balls": [
+        12,
+        26,
+        20,
+        25,
+        7
+      ],
+      "powerball": 5,
+      "sum": 90,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654617,
+      "todayRound": 50,
+      "balls": [
+        13,
+        11,
+        19,
+        20,
+        1
+      ],
+      "powerball": 0,
+      "sum": 64,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654618,
+      "todayRound": 51,
+      "balls": [
+        13,
+        18,
+        11,
+        14,
+        26
+      ],
+      "powerball": 9,
+      "sum": 82,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654619,
+      "todayRound": 52,
+      "balls": [
+        25,
+        16,
+        20,
+        15,
+        13
+      ],
+      "powerball": 5,
+      "sum": 89,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654620,
+      "todayRound": 53,
+      "balls": [
+        13,
+        12,
+        4,
+        6,
+        27
+      ],
+      "powerball": 6,
+      "sum": 62,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654621,
+      "todayRound": 54,
+      "balls": [
+        21,
+        28,
+        27,
+        11,
+        16
+      ],
+      "powerball": 4,
+      "sum": 103,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654622,
+      "todayRound": 55,
+      "balls": [
+        22,
+        27,
+        16,
+        19,
+        8
+      ],
+      "powerball": 5,
+      "sum": 92,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654623,
+      "todayRound": 56,
+      "balls": [
+        22,
+        23,
+        25,
+        16,
+        14
+      ],
+      "powerball": 9,
+      "sum": 100,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654624,
+      "todayRound": 57,
+      "balls": [
+        17,
+        28,
+        19,
+        15,
+        16
+      ],
+      "powerball": 5,
+      "sum": 95,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654625,
+      "todayRound": 58,
+      "balls": [
+        22,
+        13,
+        10,
+        23,
+        2
+      ],
+      "powerball": 8,
+      "sum": 70,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654626,
+      "todayRound": 59,
+      "balls": [
+        7,
+        1,
+        3,
+        11,
+        20
+      ],
+      "powerball": 9,
+      "sum": 42,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654627,
+      "todayRound": 60,
+      "balls": [
+        16,
+        4,
+        7,
+        1,
+        2
+      ],
+      "powerball": 4,
+      "sum": 30,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654628,
+      "todayRound": 61,
+      "balls": [
+        20,
+        24,
+        25,
+        14,
+        11
+      ],
+      "powerball": 4,
+      "sum": 94,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654629,
+      "todayRound": 62,
+      "balls": [
+        28,
+        18,
+        10,
+        8,
+        5
+      ],
+      "powerball": 0,
+      "sum": 69,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654630,
+      "todayRound": 63,
+      "balls": [
+        23,
+        1,
+        16,
+        4,
+        21
+      ],
+      "powerball": 7,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654631,
+      "todayRound": 64,
+      "balls": [
+        5,
+        14,
+        13,
+        22,
+        19
+      ],
+      "powerball": 4,
+      "sum": 73,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654632,
+      "todayRound": 65,
+      "balls": [
+        6,
+        21,
+        23,
+        11,
+        7
+      ],
+      "powerball": 0,
+      "sum": 68,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654633,
+      "todayRound": 66,
+      "balls": [
+        14,
+        24,
+        8,
+        18,
+        3
+      ],
+      "powerball": 5,
+      "sum": 67,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654634,
+      "todayRound": 67,
+      "balls": [
+        2,
+        6,
+        19,
+        26,
+        12
+      ],
+      "powerball": 6,
+      "sum": 65,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654635,
+      "todayRound": 68,
+      "balls": [
+        13,
+        26,
+        8,
+        5,
+        18
+      ],
+      "powerball": 0,
+      "sum": 70,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654636,
+      "todayRound": 69,
+      "balls": [
+        25,
+        13,
+        12,
+        4,
+        7
+      ],
+      "powerball": 5,
+      "sum": 61,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654637,
+      "todayRound": 70,
+      "balls": [
+        23,
+        20,
+        14,
+        16,
+        25
+      ],
+      "powerball": 1,
+      "sum": 98,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654638,
+      "todayRound": 71,
+      "balls": [
+        9,
+        10,
+        27,
+        25,
+        3
+      ],
+      "powerball": 6,
+      "sum": 74,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654639,
+      "todayRound": 72,
+      "balls": [
+        16,
+        25,
+        26,
+        5,
+        22
+      ],
+      "powerball": 2,
+      "sum": 94,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654640,
+      "todayRound": 73,
+      "balls": [
+        4,
+        16,
+        19,
+        12,
+        1
+      ],
+      "powerball": 8,
+      "sum": 52,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654641,
+      "todayRound": 74,
+      "balls": [
+        12,
+        25,
+        24,
+        7,
+        15
+      ],
+      "powerball": 3,
+      "sum": 83,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654642,
+      "todayRound": 75,
+      "balls": [
+        12,
+        8,
+        24,
+        3,
+        9
+      ],
+      "powerball": 7,
+      "sum": 56,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654643,
+      "todayRound": 76,
+      "balls": [
+        8,
+        23,
+        7,
+        3,
+        4
+      ],
+      "powerball": 2,
+      "sum": 45,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654644,
+      "todayRound": 77,
+      "balls": [
+        9,
+        19,
+        27,
+        13,
+        21
+      ],
+      "powerball": 7,
+      "sum": 89,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654645,
+      "todayRound": 78,
+      "balls": [
+        17,
+        24,
+        11,
+        22,
+        14
+      ],
+      "powerball": 0,
+      "sum": 88,
+      "_src": "powerballgame.co.kr"
+    },
+    {
+      "ymd": "2027-01-02",
+      "round": 1654646,
+      "todayRound": 79,
+      "balls": [
+        21,
+        1,
+        26,
+        20,
+        22
+      ],
+      "powerball": 1,
+      "sum": 90,
       "_src": "powerballgame.co.kr"
     }
   ]
